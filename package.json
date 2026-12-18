@@ -1,0 +1,17 @@
+{
+  "name": "print-safe",
+  "version": "1.0.0",
+  "description": "Check a worksheet before it goes to the photocopier: colour clashes in black and white and for colour-blind students, fixed with patterns.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.mjs 3041",
+    "test": "node tools/test-core.mjs",
+    "samples": "node tools/make-samples.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "private": true
+}

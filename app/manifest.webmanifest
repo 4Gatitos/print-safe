@@ -1,0 +1,11 @@
+{
+  "name": "Print-Safe",
+  "short_name": "Print-Safe",
+  "description": "Check a worksheet before it goes to the photocopier: colours that merge in black and white or for colour-blind students, fixed with patterns. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#1c1c1e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

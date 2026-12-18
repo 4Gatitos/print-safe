@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print-Safe · check a worksheet before you print it</title>
+  <meta name="description" content="Finds colours that merge on a black-and-white photocopy or look alike to colour-blind students, and fixes only those with dashes and hatching. Runs in your browser, offline.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="./" aria-label="Print-Safe home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="3" width="24" height="26" rx="3" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M9 11h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M9 17h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3.2 2.6"/><path d="M9 23h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 3.4"/></svg>
+      <span>Print-Safe</span>
+    </a>
+    <p class="trust"><span id="offline" class="pill" hidden>Ready offline</span> Runs in your browser. Nothing is uploaded.</p>
+  </header>
+
+  <main id="main">
+    <section id="start" class="start">
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Will this worksheet still work on the photocopier?</h1>
+          <p class="lede">Drop a worksheet, exam or figure before you print it. Print-Safe finds colours that turn into the same grey on a black-and-white copy, colours that colour-blind students can’t tell apart, and instructions that only make sense in colour. Then it fixes just those, with dashes and hatching, and keeps your colours.</p>
+        </div>
+        <figure class="hero-fig">
+          <svg class="hero-svg" viewBox="0 0 480 236" role="img" aria-labelledby="hero-cap">
+            <defs>
+              <polyline id="hero-r" points="24,159 33,164 42,169 51,173 60,176 69,177 78,178 87,178 96,176 105,173 114,170 123,165 132,160 141,154 150,147 159,140 168,133 177,125 186,118 195,110 204,103 213,97 222,91 231,86 240,81 249,78 258,76 267,74 276,74 285,75 294,77 303,80 312,84 321,88 330,94 339,100 348,107 357,114 366,122 375,129 384,137 393,144 402,151 411,157 420,163 429,168 438,172 447,175 456,177"/>
+              <polyline id="hero-g" points="24,154 33,147 42,140 51,133 60,126 69,118 78,111 87,105 96,99 105,93 114,89 123,86 132,83 141,82 150,82 159,83 168,85 177,89 186,93 195,98 204,104 213,111 222,118 231,125 240,133 249,140 258,147 267,154 276,160 285,165 294,170 303,174 312,176 321,178 330,178 339,177 348,175 357,172 366,168 375,163 384,157 393,151 402,144 411,137 420,129 429,122 438,115 447,108 456,101"/>
+              <polyline id="hero-b" points="24,96 33,95 42,94 51,94 60,95 69,96 78,98 87,100 96,103 105,106 114,109 123,113 132,118 141,122 150,127 159,131 168,136 177,141 186,146 195,150 204,154 213,158 222,162 231,165 240,168 249,170 258,172 267,173 276,174 285,174 294,173 303,172 312,171 321,169 330,166 339,163 348,159 357,155 366,151 375,147 384,142 393,137 402,133 411,128 420,123 429,119 438,114 447,110 456,107"/>
+              <clipPath id="hero-s1"><rect x="0" y="34" width="158" height="202"/></clipPath>
+              <clipPath id="hero-s2"><rect x="162" y="34" width="156" height="202"/></clipPath>
+              <clipPath id="hero-s3"><rect x="322" y="34" width="158" height="202"/></clipPath>
+            </defs>
+            <g class="hero-labels" text-anchor="middle">
+              <text x="80" y="20">In colour</text>
+              <text x="240" y="20">Photocopied</text>
+              <text x="400" y="20">With Print-Safe</text>
+            </g>
+            <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+              <g clip-path="url(#hero-s1)"><use href="#hero-r" stroke="#d62728"/><use href="#hero-g" stroke="#2ca02c"/><use href="#hero-b" stroke="#1f77b4"/></g>
+              <g clip-path="url(#hero-s2)"><use href="#hero-r" stroke="#5b5b5b"/><use href="#hero-g" stroke="#707070"/><use href="#hero-b" stroke="#646464"/></g>
+              <g clip-path="url(#hero-s3)"><use href="#hero-r" stroke="#5b5b5b"/><use href="#hero-g" stroke="#707070" stroke-dasharray="11 7"/><use href="#hero-b" stroke="#646464" stroke-dasharray="0.1 7.5"/></g>
+            </g>
+            <path d="M24 44V204H456" fill="none" stroke="#9a9aa0" stroke-width="1.5"/>
+            <path d="M160 34V226M320 34V226" stroke="#ffffff" stroke-width="6"/>
+            <path d="M160 34V226M320 34V226" stroke="#c9c8c0" stroke-width="1.2" stroke-dasharray="3 4"/>
+          </svg>
+          <figcaption id="hero-cap">One line graph three ways. In colour the three lines are easy to tell apart. On a black-and-white copy they become almost the same grey. Print-Safe adds dashes and dots to two of them, so they stay different on paper.</figcaption>
+        </figure>
+        <label class="drop" id="drop">
+          <input id="file" type="file" accept="application/pdf,.pdf,image/png,image/jpeg,image/webp">
+          <span class="drop-main">Drop a PDF or image here</span>
+          <span class="drop-sub">or <span class="link">choose a file</span> · PDF, PNG, JPG or WebP</span>
+        </label>
+        <p id="open-error" class="open-error" role="alert" hidden></p>
+        <div class="samples" role="group" aria-label="Sample worksheets">
+          <span class="samples-label">No file to hand? Try a sample:</span>
+          <button type="button" class="chip" data-sample="predator-prey-en.pdf">Line graph · English</button>
+          <button type="button" class="chip" data-sample="mapa-tiempo-es.pdf">Weather map · Spanish</button>
+          <button type="button" class="chip" data-sample="vendes-cantina-ca.pdf">Bar chart · Catalan</button>
+          <button type="button" class="chip" data-sample="plant-growth-en.pdf">Word + Excel chart</button>
+        </div>
+        <p class="note">The samples are made-up sheets created for this demo.</p>
+      </div>
+      <ol class="checks">
+        <li>
+          <h2>Black-and-white copy</h2>
+          <p>Two colours can turn into the same grey, so a key stops working for the whole class. Light colours like yellow can vanish.</p>
+        </li>
+        <li>
+          <h2>Colour vision</h2>
+          <p>About 1 in 12 boys is colour-blind, and many don’t know it. We simulate the three main types and flag pairs that look alike.</p>
+        </li>
+        <li>
+          <h2>Colour-only instructions</h2>
+          <p>“Shade the area under the red line” fails if red can’t be told apart. We find these sentences in English, Spanish and Catalan.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="work" class="work" hidden>
+      <aside class="panel" aria-label="Report">
+        <div class="file-row">
+          <div>
+            <p class="eyebrow">Checking</p>
+            <h1 id="file-name" class="file-name" tabindex="-1"></h1>
+          </div>
+          <button type="button" id="new-file" class="ghost">New file</button>
+        </div>
+        <nav id="pager" class="pager" hidden aria-label="Pages">
+          <button type="button" id="prev" class="ghost" aria-label="Previous page">‹</button>
+          <span id="page-label"></span>
+          <button type="button" id="next" class="ghost" aria-label="Next page">›</button>
+        </nav>
+
+        <div id="summary" class="summary"></div>
+        <div class="actions">
+          <button type="button" id="fix" class="primary">Fix with patterns</button>
+          <button type="button" id="undo" class="ghost" hidden>Undo fix</button>
+        </div>
+
+        <h2 class="section-title" id="issues-title">Colours</h2>
+        <ol id="issues" class="issues"></ol>
+
+        <h2 class="section-title" id="text-title">Words that rely on colour</h2>
+        <ol id="text-issues" class="issues"></ol>
+
+        <section id="export" class="export" hidden>
+          <h2 class="section-title">Print-ready copy</h2>
+          <p class="muted" id="export-note"></p>
+          <div class="actions">
+            <button type="button" id="dl-pdf" class="primary">Download PDF</button>
+            <button type="button" id="dl-png" class="ghost">Download image</button>
+          </div>
+        </section>
+
+        <details class="settings">
+          <summary>Settings and method</summary>
+          <fieldset>
+            <legend>Sensitivity</legend>
+            <label><input type="radio" name="sens" value="strict"> Strict</label>
+            <label><input type="radio" name="sens" value="normal" checked> Normal</label>
+            <label><input type="radio" name="sens" value="lenient"> Lenient</label>
+          </fieldset>
+          <label class="check"><input type="checkbox" id="include-warn"> Also fix borderline findings</label>
+          <label class="check"><input type="checkbox" id="keys" checked> Single-key shortcuts: O original, B black-and-white copy, C colour-blind, A before or after</label>
+          <div class="method">
+            <p><strong>How it decides.</strong> Inks are grouped in CIELAB. Colour vision is simulated with Machado, Oliveira and Fernandes (2009) and compared with CIEDE2000. Copies are checked with two common colour-to-grey conversions, keeping the worse one. Thresholds are provisional and shown on each finding.</p>
+            <p><strong>How it fixes.</strong> It picks the fewest colours that need a pattern so that every clashing pair differs in texture, gives clashing colours different patterns, and leaves text untouched. In a PDF the fix is a layer on top, so text stays selectable.</p>
+            <p><strong>What it leaves alone.</strong> Text, small marks and boxes with text on them are never patterned, so everything stays readable. Colour scales, shading and photos are reported but not patterned: labels work better there.</p>
+            <p><strong>Limits.</strong> Simulations are approximations, real copiers vary, and it has not yet been tested with colour-blind students. Photos of paper and scanned text are not handled well yet. Long PDFs: the first 40 pages are checked.</p>
+          </div>
+        </details>
+      </aside>
+
+      <section class="stage" aria-label="Preview">
+        <div class="toolbar">
+          <div class="seg" role="group" aria-label="View">
+            <button type="button" data-view="original" aria-pressed="true">Original</button>
+            <button type="button" data-view="grey" aria-pressed="false">B/W copy</button>
+            <button type="button" data-view="cvd" aria-pressed="false">Colour-blind</button>
+          </div>
+          <label class="select" id="cvd-wrap" hidden>
+            <span class="sr-only">Type of colour blindness</span>
+            <select id="cvd">
+              <option value="deutan">Deuteranopia (green-blind)</option>
+              <option value="protan">Protanopia (red-blind)</option>
+              <option value="tritan">Tritanopia (blue-blind, rare)</option>
+            </select>
+          </label>
+          <div class="seg" role="group" aria-label="Before or after the fix" id="ba">
+            <button type="button" data-after="0" aria-pressed="true">Before</button>
+            <button type="button" data-after="2" aria-pressed="false" disabled>Compare</button>
+            <button type="button" data-after="1" aria-pressed="false" disabled>After</button>
+          </div>
+          <label class="split" id="split-wrap" hidden>
+            <span class="sr-only">Divider between before (left) and after (right)</span>
+            <input type="range" id="split" min="0" max="100" step="1" value="50">
+          </label>
+        </div>
+        <div class="canvas-wrap">
+          <div class="canvas-box" id="canvas-box">
+            <canvas id="view" role="img" aria-label="Worksheet preview"></canvas>
+            <span class="tag tag-l" aria-hidden="true">Before</span>
+            <span class="tag tag-r" aria-hidden="true">After</span>
+          </div>
+          <div id="busy" class="busy" hidden><span class="spinner" aria-hidden="true"></span><span id="busy-text">Working…</span></div>
+        </div>
+        <p id="caption" class="caption"></p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Print-Safe · built for Ryze Hacks 2026 · uses <a href="https://mozilla.github.io/pdf.js/">PDF.js</a> and <a href="https://pdf-lib.js.org/">pdf-lib</a></p>
+  </footer>
+  <div id="status" class="sr-only" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

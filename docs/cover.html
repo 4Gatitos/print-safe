@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Print-Safe cover</title>
+<link rel="stylesheet" href="../app/styles.css">
+<style>
+  html, body { width: 1500px; height: 1000px; overflow: hidden; }
+  body { display: block; background: var(--paper); }
+  .cover { display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; align-items: center; height: 1000px; padding: 0 70px; }
+  .brand { font-size: 30px; gap: 14px; }
+  .brand .logo { width: 46px; height: 46px; }
+  h1 { font-size: 60px; line-height: 1.04; letter-spacing: -0.03em; margin: 40px 0 26px; }
+  p.sub { font-size: 25px; line-height: 1.45; color: var(--ink-2); margin: 0 0 34px; max-width: 30ch; }
+  .chips { display: flex; gap: 10px; flex-wrap: wrap; }
+  .chips span { border: 1px solid var(--line-2); background: var(--card); border-radius: 99px; padding: 7px 16px; font-size: 18px; color: var(--ink-2); }
+  figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 30px 28px 22px; box-shadow: var(--shadow); }
+  .hero-labels { font-size: 15px; }
+  figcaption { font-size: 19px; color: var(--ink-2); margin-top: 16px; line-height: 1.4; }
+</style></head>
+<body><div class="cover">
+  <div>
+    <div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="3" width="24" height="26" rx="3" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M9 11h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M9 17h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3.2 2.6"/><path d="M9 23h9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 3.4"/></svg><span>Print-Safe</span></div>
+    <h1>Will this worksheet still work on the photocopier?</h1>
+    <p class="sub">Finds colours that merge in black and white or for colour-blind students, and fixes only those, with dashes and hatching.</p>
+    <div class="chips"><span>Runs in the browser</span><span>Works offline</span><span>Nothing uploaded</span><span>English · Español · Català</span></div>
+  </div>
+  <figure><svg class="hero-svg" viewBox="0 0 480 236" role="img" aria-label="One line graph in colour, photocopied, and with Print-Safe">
+            <defs>
+              <polyline id="hero-r" points="24,159 33,164 42,169 51,173 60,176 69,177 78,178 87,178 96,176 105,173 114,170 123,165 132,160 141,154 150,147 159,140 168,133 177,125 186,118 195,110 204,103 213,97 222,91 231,86 240,81 249,78 258,76 267,74 276,74 285,75 294,77 303,80 312,84 321,88 330,94 339,100 348,107 357,114 366,122 375,129 384,137 393,144 402,151 411,157 420,163 429,168 438,172 447,175 456,177"/>
+              <polyline id="hero-g" points="24,154 33,147 42,140 51,133 60,126 69,118 78,111 87,105 96,99 105,93 114,89 123,86 132,83 141,82 150,82 159,83 168,85 177,89 186,93 195,98 204,104 213,111 222,118 231,125 240,133 249,140 258,147 267,154 276,160 285,165 294,170 303,174 312,176 321,178 330,178 339,177 348,175 357,172 366,168 375,163 384,157 393,151 402,144 411,137 420,129 429,122 438,115 447,108 456,101"/>
+              <polyline id="hero-b" points="24,96 33,95 42,94 51,94 60,95 69,96 78,98 87,100 96,103 105,106 114,109 123,113 132,118 141,122 150,127 159,131 168,136 177,141 186,146 195,150 204,154 213,158 222,162 231,165 240,168 249,170 258,172 267,173 276,174 285,174 294,173 303,172 312,171 321,169 330,166 339,163 348,159 357,155 366,151 375,147 384,142 393,137 402,133 411,128 420,123 429,119 438,114 447,110 456,107"/>
+              <clipPath id="hero-s1"><rect x="0" y="34" width="158" height="202"/></clipPath>
+              <clipPath id="hero-s2"><rect x="162" y="34" width="156" height="202"/></clipPath>
+              <clipPath id="hero-s3"><rect x="322" y="34" width="158" height="202"/></clipPath>
+            </defs>
+            <g class="hero-labels" text-anchor="middle">
+              <text x="80" y="20">In colour</text>
+              <text x="240" y="20">Photocopied</text>
+              <text x="400" y="20">With Print-Safe</text>
+            </g>
+            <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+              <g clip-path="url(#hero-s1)"><use href="#hero-r" stroke="#d62728"/><use href="#hero-g" stroke="#2ca02c"/><use href="#hero-b" stroke="#1f77b4"/></g>
+              <g clip-path="url(#hero-s2)"><use href="#hero-r" stroke="#5b5b5b"/><use href="#hero-g" stroke="#707070"/><use href="#hero-b" stroke="#646464"/></g>
+              <g clip-path="url(#hero-s3)"><use href="#hero-r" stroke="#5b5b5b"/><use href="#hero-g" stroke="#707070" stroke-dasharray="11 7"/><use href="#hero-b" stroke="#646464" stroke-dasharray="0.1 7.5"/></g>
+            </g>
+            <path d="M24 44V204H456" fill="none" stroke="#9a9aa0" stroke-width="1.5"/>
+            <path d="M160 34V226M320 34V226" stroke="#ffffff" stroke-width="6"/>
+            <path d="M160 34V226M320 34V226" stroke="#c9c8c0" stroke-width="1.2" stroke-dasharray="3 4"/>
+          </svg><figcaption>The same graph in colour, on a black-and-white copy, and after Print-Safe.</figcaption></figure>
+</div></body></html>
